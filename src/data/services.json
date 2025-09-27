@@ -1,0 +1,146 @@
+[
+    {
+        "id": 1,
+        "tab": 0,
+        "description_en": "Mobile-optimized online catalog with category filters, product galleries, and SKU-level details. Includes quick inquiry buttons, shareable product links, and image zoom for high-resolution photos.",
+        "description_ar": "كتالوج إلكتروني محسّن للجوال مع فلاتر للفئات، معرض صور للمنتجات، وتفاصيل على مستوى رقم الصنف. يتضمن أزرار طلب عرض سعر، روابط مشاركة، وخاصية تكبير للصور عالية الدقة."
+    },
+    {
+        "id": 2,
+        "tab": 0,
+        "description_en": "Advanced search and smart suggestions within the catalog — typeahead, synonyms, and faceted filters (brand, price, availability). Supports CSV export of filtered lists for sales teams.",
+        "description_ar": "بحث متقدم واقتراحات ذكية داخل الكتالوج — تصحيح تلقائي، اقتراحات أثناء الكتابة، وفلاتر متعددة (العلامة التجارية، السعر، التوفر). يدعم تصدير القوائم المفلترة بصيغة CSV لفرق المبيعات."
+    },
+    {
+        "id": 3,
+        "tab": 0,
+        "description_en": "Product detail pages with specifications, downloadable datasheets, compatible accessories, and recommended bundles. Stock status and lead times displayed in real time.",
+        "description_ar": "صفحات تفاصيل المنتج مع المواصفات، ملفات PDF قابلة للتحميل، الاكسسوارات المتوافقة، واقتراحات حزَم. تُعرض حالة المخزون وأوقات التسليم بشكل آني."
+    },
+    {
+        "id": 4,
+        "tab": 0,
+        "description_en": "Wholesale catalog view for B2B customers with tiered pricing, bulk-quantity discounts, minimum order quantities, and an RFQ (request for quote) workflow.",
+        "description_ar": "عرض كتالوج بالجملة لعملاء الشركات مع تسعير متعدد المستويات، خصومات للكميات الكبيرة، كميات طلب أدنى، ومسار عمل لطلبات عروض الأسعار (RFQ)."
+    },
+    {
+        "id": 5,
+        "tab": 0,
+        "description_en": "Content-managed banners and seasonal promotions integrated into the catalog, with scheduling, A/B testing, and analytics to measure conversion uplift.",
+        "description_ar": "لافتات ترويجية قابلة للإدارة ومواسم عروض مدمجة بالكتالوج، مع جدولة، اختبارات A/B، وتحليلات لقياس نسبة التحويل وتحسن الأداء."
+    },
+    {
+        "id": 6,
+        "tab": 0,
+        "description_en": "Customer account features: saved product lists, order history, repeat-order shortcuts, and role-based access for procurement teams.",
+        "description_ar": "ميزات حساب العميل: قوائم المنتجات المحفوظة، تاريخ الطلبات، اختصارات لإعادة الطلب، وصلاحيات مبنية على الدور لفرق المشتريات."
+    },
+    {
+        "id": 7,
+        "tab": 1,
+        "description_en": "Same-day city delivery with time-window selection, live driver tracking, and contactless drop-off options for urban customers.",
+        "description_ar": "خدمة توصيل داخل المدينة في نفس اليوم مع اختيار نافذة زمنية، تتبع سائق مباشر، وخيارات تسليم دون تلامس للزبائن في المناطق الحضرية."
+    },
+    {
+        "id": 8,
+        "tab": 1,
+        "description_en": "Route-optimized multi-stop deliveries with ETA updates, proof-of-delivery (photo/signature), and insured handling for high-value shipments.",
+        "description_ar": "توصيل متعدّد المحطات مع تحسين المسار وتحديثات وقت الوصول المتوقع، إثبات التسليم (صورة/توقيع)، ومعالجة مؤمّنة للشحنات عالية القيمة."
+    },
+    {
+        "id": 9,
+        "tab": 1,
+        "description_en": "Scheduled recurring deliveries for businesses (daily/weekly/monthly) with customizable packaging options and subscription billing.",
+        "description_ar": "خدمة توصيل مجدولة ومتكررة للشركات (يومي/أسبوعي/شهري) مع خيارات تغليف مخصصة وفوترة بنظام الاشتراك."
+    },
+    {
+        "id": 10,
+        "tab": 1,
+        "description_en": "Express next-flight-out and intercity courier options for urgent shipments, with customs paperwork support and priority handling.",
+        "description_ar": "خيار تسليم سريع بالرحلات التالية وخدمات مندوب بين المدن للشحنات العاجلة، مع دعم مستندات الجمارك ومعالجة ذات أولوية."
+    },
+    {
+        "id": 11,
+        "tab": 1,
+        "description_en": "White-glove delivery for fragile or complex items including inside placement, setup assistance, and removal of old equipment.",
+        "description_ar": "خدمة توصيل متميزة للأغراض الهشة أو المعقّدة تشمل وضعها داخل المبنى، مساعدة بالتركيب، وإزالة الأجهزة القديمة."
+    },
+    {
+        "id": 12,
+        "tab": 1,
+        "description_en": "Delivery analytics dashboard for businesses: delivery times, success rate, average ETA deviation, and driver performance metrics.",
+        "description_ar": "لوحة تحكم تحليلات التوصيل للشركات: أوقات التوصيل، معدل النجاح، متوسط انحراف وقت الوصول المتوقع، ومقاييس أداء السائقين."
+    },
+    {
+        "id": 13,
+        "tab": 2,
+        "description_en": "Preventive maintenance contracts covering periodic inspections, cleaning, and component replacements to extend equipment lifetime.",
+        "description_ar": "عقود صيانة وقائية تغطي فحوصات دورية، تنظيف، واستبدال قطع لتطويل عمر المعدات."
+    },
+    {
+        "id": 14,
+        "tab": 2,
+        "description_en": "Emergency on-call repairs with rapid dispatch, remote diagnostics, and field engineers equipped with common spare parts.",
+        "description_ar": "خدمة تصليح طارئ بنظام الاستدعاء مع إرسال سريع، تشخيص عن بُعد، ومهندسي ميدان مزودين بقطع غيار شائعة."
+    },
+    {
+        "id": 15,
+        "tab": 2,
+        "description_en": "Calibration and testing services for electrical and measurement equipment with certificates, traceable standards, and warranty on work performed.",
+        "description_ar": "خدمات معايرة واختبار للمعدات الكهربائية ومعدات القياس مع شهادات، معايير قابلة للتتبع، وضمان على الأعمال المنفذة."
+    },
+    {
+        "id": 16,
+        "tab": 2,
+        "description_en": "Planned shutdown maintenance and project-based overhauls with resource planning, risk assessment, and post-work reporting.",
+        "description_ar": "صيانة عند التوقف المخطط وإصلاحات شاملة بمشروع محدد مع تخطيط الموارد، تقييم المخاطر، وتقارير بعد الانتهاء."
+    },
+    {
+        "id": 17,
+        "tab": 2,
+        "description_en": "Spare-parts inventory management and procurement assistance to reduce downtime — includes reorder alerts and prioritized sourcing.",
+        "description_ar": "إدارة مخزون قطع الغيار ومساعدة في الشراء لتقليل وقت التوقف — تشمل تنبيهات إعادة الطلب ومصادر شراء ذات أولوية."
+    },
+    {
+        "id": 18,
+        "tab": 2,
+        "description_en": "Remote monitoring and health checks via IoT sensors for early fault detection, automated alerts, and monthly performance summaries.",
+        "description_ar": "مراقبة عن بُعد وفحوصات صحة الأجهزة عبر حساسات إنترنت الأشياء لاكتشاف الأعطال مبكراً، تنبيهات آلية، وملخصات أداء شهرية."
+    },
+    {
+        "id": 19,
+        "tab": 3,
+        "description_en": "Site assessment and technical consulting to design fit-for-purpose solutions, including load calculations and environmental impact notes.",
+        "description_ar": "تقييم الموقع واستشارات تقنية لتصميم حلول مناسبة للغرض، تشمل حسابات الأحمال وملاحظات حول التأثير البيئي."
+    },
+    {
+        "id": 20,
+        "tab": 3,
+        "description_en": "Solution architecture and implementation roadmaps to scale systems securely, with integration plans for existing workflows and vendors.",
+        "description_ar": "هندسة الحلول وخُطط تنفيذية لتوسيع النظم بأمان، مع خطط تكامل لسير العمل والموردين الحاليين."
+    },
+    {
+        "id": 21,
+        "tab": 3,
+        "description_en": "Training workshops and handover packages for operations teams, including user manuals, quick-start guides, and on-site coaching sessions.",
+        "description_ar": "ورش تدريبية وحزم تسليم لفرق التشغيل، تشمل كتيبات الاستخدام، أدلة البدء السريعة، وجلسات تدريب ميدانية."
+    },
+    {
+        "id": 22,
+        "tab": 3,
+        "description_en": "Vendor selection and procurement advisory services, RFP preparation, bid evaluation, and contract negotiation support.",
+        "description_ar": "خدمات استشارية لاختيار الموردين وعمليات الشراء، إعداد طلبات العروض (RFP)، تقييم العطاءات، ودعم تفاوض العقود."
+    },
+    {
+        "id": 23,
+        "tab": 3,
+        "description_en": "Compliance and safety audits to ensure installations meet local regulations, with corrective action plans and certification assistance.",
+        "description_ar": "تدقيقات الامتثال والسلامة لضمان مطابقة التركيبات للوائح المحلية، مع خطط إجراءات تصحيحية ومساعدة بالحصول على الشهادات."
+    },
+    {
+        "id": 24,
+        "tab": 3,
+        "description_en": "Post-deployment support packages with SLA options, periodic system health reviews, and a dedicated account manager for escalations.",
+        "description_ar": "حزم دعم بعد النشر مع خيارات اتفاقية مستوى الخدمة (SLA)، مراجعات دورية لصحة النظام، ومدير حساب مخصص للتصعيدات."
+    }
+]
